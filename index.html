@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nooryosif - CV</title>
+    <!-- TODO 1: أضف meta charset UTF-8 -->
+    <!-- TODO 1: أضف عنوان الصفحة "Your Name - CV" -->
+<style>
+    body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0f0f1a;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+.cv-header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 15px;
+}
+.skills-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skills-list li {
+    display: inline-block;
+    background: #4caf50;
+    color: white;
+    margin: 5px;
+    border-radius: 20px;
+    padding: 5px 15px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #4caf50;
+    padding: 10px;
+    text-align: center;
+}
+
+thead {
+    background-color: #16213e;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #1a1a2e;
+}
+a {
+    color: #4caf50;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #81c784;
+    text-decoration: underline;
+}
+.cv-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #1a1a2e;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+figure img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #4caf50;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+</style>
+
+</head>
+<body>
+    <div class="cv-container">
+
+    <!-- ======================================= -->
+    <!-- قسم الترويسة (HEADER) -->
+    <!-- ======================================= -->
+     <header class="cv-header">
+    <!-- TODO 2: أضف اسمك كعنوان h1 -->
+     <h1>Nooryosif</h1>
+
+    <!-- TODO 2: أضف مسمّاك الوظيفي / هدفك المهني كعنوان h2 -->
+     <h2>هدفي المهني :تطوير مواقع الويب</h2>
+
+    <!-- TODO 2: أضف نبذة قصيرة عنك في فقرة -->
+     <p>انا طالبة جامعية اتعلم تصميم مواقع الويب واسعي لتطوير مهاراتي في البرمحة</p>
+     </header>
+
+    <hr>
+
+    <!-- ======================================= -->
+    <!-- قسم الصورة (PHOTO) -->
+    <!-- ======================================= -->
+
+    <!-- TODO 3: أضف صورتك باستخدام figure و img و figcaption -->
+    <!-- مثال: -->
+    <!-- <figure> -->
+    <!--     <img src="your-photo.jpg" alt="Your Name" width="200"> -->
+    <!--     <figcaption>Your Name - Photo</figcaption> -->
+    <!-- </figure> -->
+     <figure>
+        <img
+        src="https://via.placeholder.com/200x200" alt="Nooryosif" width="200">
+        <figcaption>Nooryosif - Photo</figcaption>
+        </figure>
+    <hr>
+
+    <!-- ======================================= -->
+    <!-- قسم المهارات (SKILLS) -->
+    <!-- ======================================= -->
+
+    <!-- TODO 4: أضف عنوان h2 "المهارات" -->
+     <h2>المهارات</h2>
+
+    <!-- TODO 4: أضف قائمة غير مرتّبة فيها 5 مهارات على الأقل -->
+    <!-- أمثلة على المهارات: HTML, CSS, JavaScript, Python, Git -->
+     <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Git</li>
+        </ul>
+    <hr>
+
+    <!-- ======================================= -->
+    <!-- قسم التعليم (EDUCATION) -->
+    <!-- ======================================= -->
+
+    <!-- TODO 5: أضف عنوان h2 "التعليم" -->
+     <h2>التعليم</h2>
+
+    <!-- TODO 5: أنشئ جدولًا بالهيكل التالي: -->
+    <!--   thead: السنة | الجامعة | الدرجة العلمية -->
+    <!--   tbody: صفّان على الأقل من بيانات تعليمك -->
+    <!-- مثال: -->
+    <!-- <table border="1"> -->
+    <!--     <thead> -->
+    <!--         <tr> -->
+    <!--             <th>Year</th> -->
+    <!--             <th>University</th> -->
+    <!--             <th>Degree</th> -->
+    <!--         </tr> -->
+    <!--     </thead> -->
+    <!--     <tbody> -->
+    <!--         <tr>...</tr> -->
+    <!--     </tbody> -->
+    <!-- </table> -->
+     <table border="1">
+        <thead>
+            <tr>
+                <th>السنة</th>
+                <th>الجامعة</th>
+                <th>الدرجة العلمية</th>
+            </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2026</td>
+                    <td>جامعة الاقصي</td>
+                    <td>بكالوريوس</td>
+                </tr>
+                <tr>
+                    <td>2019</td>
+                    <td>المدرسة الثانوية</td>
+                    <td>الثانوية العامة</td>
+                </tr>
+            </tbody>
+     </table>
+    <hr>
+
+    <!-- ======================================= -->
+    <!-- قسم الخبرات (EXPERIENCE) -->
+    <!-- ======================================= -->
+
+    <!-- TODO 6: أضف عنوان h2 "الخبرات" -->
+
+    <!-- TODO 6: أضف قائمة مرتّبة (ol) فيها 3 خبرات على الأقل -->
+    <!-- رتّبها من الأحدث إلى الأقدم -->
+    <!-- كل عنصر يحتوي على: المسمّى الوظيفي - الشركة (السنة) -->
+      <h2>الخبرات</h2>
+      <ol>
+        <li>2026 - مشروع جامعي - تصميم صفحة ويب </li>
+        <li>انشاء مستودع GitHub - - مشروع جامعي 2026 </li>
+        <li>تصميم صفحة سيرة ذاتية باستخدام HTML - مشروع جامعي - 2026</li>
+      </ol>
+    <hr>
+
+    <!-- ======================================= -->
+    <!-- قسم التواصل (CONTACT) -->
+    <!-- ======================================= -->
+
+    <!-- TODO 7: أضف عنوان h2 "التواصل" -->
+
+    <!-- TODO 7: أضف الروابط التالية: -->
+    <!--   - رابط بريد إلكتروني باستخدام mailto: -->
+    <!--   - رابط هاتف باستخدام tel: -->
+    <!--   - رابط حسابك على GitHub (يُفتح في تبويب جديد) -->
+    <!-- مثال: -->
+    <!-- <ul> -->
+    <!--     <li><a href="mailto:your@email.com">Email Me</a></li> -->
+    <!--     <li><a href="tel:+123456789">Call Me</a></li> -->
+    <!--     <li><a href="https://github.com/yourusername" target="_blank">GitHub</a></li> -->
+    <!-- </ul> -->
+    <h2>التواصل</h2>
+    <ul>
+        <li><a href="mailto:noormmg4444@gmail.com" > البريد الالكتروني</a></li>
+        <li><a href="tel:+972597727087">رقم الهاتف</a></li>
+        <li><a
+            href="https://github.com/noormmg4444-glitch"
+            target="-blank">GitHub</a></li>
+    </ul>
+</div>
+</body>
+</html>
